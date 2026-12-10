@@ -80,6 +80,7 @@ Contributions are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md).
 - [Lumber sizes](https://syntaxflow.io/wood/lumber-sizes/) — nominal and actual sizes.
 - [Stair calculator](https://syntaxflow.io/wood/stair-calculator/) — rise, going and stringer length.
 - [Sheet weight](https://syntaxflow.io/wood/sheet-weight/) — plywood, MDF, chipboard and OSB per sheet and per m², with the makers’ densities.
+-  [Fence Calculator Online](https://fencecalculatoronline.com) — posts, pickets, rails, gates, concrete and cost for a fence run.
 
 ## Open data and formulas
 
