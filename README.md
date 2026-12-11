@@ -55,6 +55,7 @@ Contributions are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md).
 ## Concrete, masonry and areas
 
 - [Concrete calculator (Calculator.net)](https://www.calculator.net/concrete-calculator.html) — volume of slabs, footings and columns.
+- [Concrete slab calculator](https://concreteslabcalculatoronline.com/) — volume, bags and cost for a slab.
 - [Square footage calculator (Calculator.net)](https://www.calculator.net/square-footage-calculator.html) — areas of common shapes.
 - [BTU calculator (Calculator.net)](https://www.calculator.net/btu-calculator.html) — heating and cooling needs of a room.
 - [Blocklayer](https://www.blocklayer.com/) — calculators for stairs, roofs, framing and blockwork.
